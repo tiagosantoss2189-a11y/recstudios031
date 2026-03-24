@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REC STUDIOS | Portfólio Organizado</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { 
+            --bg: #E6E4E1; 
+            --text: #1C1C1C; 
+            --accent: #E31C2C; 
+            --font-sans: 'Inter', sans-serif; 
+        }
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg); color: var(--text); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 30px; }
+        
+        header { padding: 60px 0 30px; text-align: center; }
+        .main-logo { max-width: 200px; height: auto; }
+
+        .about-section { padding: 20px 0 40px; text-align: center; }
+        .location-tag { color: var(--accent); font-weight: 800; font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px; display: block; }
+        .about-title { font-size: 2.2rem; font-weight: 800; margin-bottom: 15px; letter-spacing: -1px; }
+        .about-text { font-size: 1.1rem; color: #444; line-height: 1.6; max-width: 750px; margin: 0 auto; }
+
+        /* Estilo dos Títulos das Categorias */
+        .category-title { 
+            font-size: 0.75rem; 
+            text-transform: uppercase; 
+            letter-spacing: 3px; 
+            color: #888; 
+            margin: 50px 0 20px; 
+            display: block;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        .grid-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 20px; }
+        .bento-card { background: #fff; border-radius: 15px; overflow: hidden; height: 400px; position: relative; }
+        .bento-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
+        .bento-card:hover img { transform: scale(1.05); }
+
+        footer { padding: 80px 0 60px; background: #DDDCD9; border-radius: 40px 40px 0 0; margin-top: 60px; }
+        .footer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .contact-box { background: #fff; padding: 35px; border-radius: 20px; text-decoration: none; color: var(--text); text-align: center; transition: 0.3s; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+        .contact-box:hover { background: var(--text); color: #fff; transform: translateY(-5px); }
+        .contact-box i { font-size: 2rem; color: var(--accent); margin-bottom: 15px; display: block; }
+        .contact-box h3 { font-size: 1.4rem; font-weight: 800; }
+
+        @media (max-width: 700px) { 
+            .grid-row { grid-template-columns: 1fr; } 
+            .footer-grid { grid-template-columns: 1fr; }
+            .bento-card { height: 300px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <img src="logo-rec.png" onerror="this.src='logo-rec.jpg'" alt="REC STUDIOS" class="main-logo">
+        </div>
+    </header>
+
+    <section class="about-section">
+        <div class="container">
+            <span class="location-tag">Itabirito • MG</span>
+            <h1 class="about-title">Estética e Produção de Elite</h1>
+            <p class="about-text">Gravamos em 4K com equipamentos profissionais, drones e mobile para o máximo de qualidade audiovisual.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        
+        <span class="category-title">Ensaios de Noivas</span>
+        <div class="grid-row">
+            <div class="bento-card"><img src="noiva1.jpg" onerror="this.src='noiva1.jpeg'"></div>
+            <div class="bento-card"><img src="noiva2.jpg" onerror="this.src='noiva2.jpeg'"></div>
+        </div>
+
+        <span class="category-title">Ensaios de Modelo</span>
+        <div class="grid-row">
+            <div class="bento-card"><img src="modelo1.jpg" onerror="this.src='modelo1.jpeg'"></div>
+            <div class="bento-card"><img src="modelo2.jpg" onerror="this.src='modelo2.jpeg'"></div>
+        </div>
+
+        <span class="category-title">Jogos do Cruzeiro</span>
+        <div class="grid-row">
+            <div class="bento-card"><img src="cruzeiro1.jpg" onerror="this.src='cruzeiro1.jpeg'"></div>
+            <div class="bento-card"><img src="cruzeiro2.jpg" onerror="this.src='cruzeiro2.jpeg'"></div>
+        </div>
+
+        <span class="category-title">Fotografia Gastronômica</span>
+        <div class="grid-row">
+            <div class="bento-card"><img src="comida1.jpg" onerror="this.src='comida1.jpeg'"></div>
+            <div class="bento-card"><img src="comida2.jpg" onerror="this.src='comida2.jpeg'"></div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <a href="https://wa.me/5531989139506" target="_blank" class="contact-box">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>Tiago Santos</h3>
+                    <p>(31) 98913-9506</p>
+                </a>
+                <a href="https://wa.me/5531989891857" target="_blank" class="contact-box">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>Lucas de Lima</h3>
+                    <p>(31) 98989-1857</p>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
